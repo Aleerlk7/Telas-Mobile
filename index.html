@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./styles.css">
+</head>
+
+<body>
+    <div style="display: flex;flex-direction: column;align-items: center;">
+        <div>
+            <header style="font-size: 36px;">
+                Calculadora - Profs
+            </header>
+
+            <section style="margin-top: 40px">
+                <div id="displayCalculate" style="width: 678px; height: 50px;  border: 2px solid #6969694a;">
+                    <!-- Essa div, vc utilizará para adicionar os valores que foi colocando conforme o botão apertado -->
+                </div>
+                <div style="display: flex; flex-direction: row; gap: 8px;">
+                    <div id="btnNumber1" class="btnContainer" onclick="MostraNumero(1)">
+                        <div class="numberIcon">
+                            1
+                        </div>
+                    </div>
+                    <div id="btnNumber2" class="btnContainer" onclick="MostraNumero(2)">
+
+                        <div class="numberIcon">
+                            2
+                        </div>
+                    </div>
+                    <div id="btnNumber3" class="btnContainer" onclick="MostraNumero(3)">
+                        <div class="numberIcon">
+                            3
+                        </div>
+                    </div>
+                    <div id="btnAdd" class="btnContainerWithIcon" onclick="MostraOperacao('+')">
+                        <div class="operationIcon">
+                            +
+                        </div>
+                        <div>
+                            Adição
+                        </div>
+                    </div>
+                </div>
+        </div>
+        </section>
+    </div>
+
+    <script src="./script.js"></script>
+</body>
+
+</html>

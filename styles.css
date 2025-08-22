@@ -1,0 +1,45 @@
+.btnContainerWithIcon {
+    width: 164px; 
+    height: 56px; 
+    border: 1px solid #6969694a; 
+    border-radius: 6px;     
+    display: flex;
+    align-items: center;
+    margin-top: 21px;
+    flex-direction: row;
+    gap: 8px;
+    cursor: pointer;
+}
+
+.btnContainer {
+    width: 164px; 
+    height: 56px; 
+    border: 1px solid #6969694a; 
+    border-radius: 6px;     
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 21px;
+    cursor: pointer;
+}
+
+.numberIcon {
+    background-color: #6969694a; 
+    width: 32px; 
+    height: 32px; 
+    border-radius: 24px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.operationIcon {
+    margin-left: 12px;
+    background-color: #6969694a; 
+    width: 32px; 
+    height: 32px; 
+    border-radius: 24px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
